@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  background: #0b0b10;
+  color: #e7e7ee;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ===== MathJax 色块网格：无缝渲染兜底（A 节核心）===== */
+/* 无论 LaTeX 层间距命令是否生效，这里强制清零所有间距 */
+.bead-grid mjx-container {
+  line-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.bead-grid mjx-container[display="true"] {
+  margin: 0 !important;
+  text-align: left !important;
+}
+.bead-grid mjx-container svg {
+  display: block;
+}
+/* MathJax v3 HTML-CSS 输出底层是 table */
+.bead-grid table {
+  border-collapse: collapse !important;
+  border-spacing: 0 !important;
+}
+.bead-grid td,
+.bead-grid mjx-mtr,
+.bead-grid mjx-mtd {
+  padding: 0 !important;
+  margin: 0 !important;
+  line-height: 0 !important;
+  border: 0 !important;
+}
+.bead-grid mjx-mtd {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
